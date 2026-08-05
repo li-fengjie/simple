@@ -109,6 +109,17 @@
                     </div>
                 </div>
                 <div class="phone-glow"></div>
+                <!-- 小程序码卡片（显著位置）：放真实小程序码后自动显示，否则显示伪二维码兜底 -->
+                <div class="hero-qr-card">
+                    <div class="qr-slot">
+                        <div class="qr qr-fallback"><div class="qr-grid"></div><div class="qr-logo">答</div></div>
+                        <img class="wxacode" src="assets/img/wxacode.png" alt="大学答案 微信小程序码" onerror="this.classList.add('missing')">
+                    </div>
+                    <div class="hero-qr-text">
+                        <strong>扫码即用</strong>
+                        <small>微信扫一扫 · 免下载</small>
+                    </div>
+                </div>
             </div>
         </div>
         <div class="wave">
@@ -233,89 +244,146 @@
         <div class="container">
             <div class="section-head reveal">
                 <span class="section-tag">应用展示</span>
-                <h2 class="section-title">三大核心场景，<span class="grad-text">一目了然</span></h2>
+                <h2 class="section-title">五大核心场景，<span class="grad-text">一目了然</span></h2>
                 <p class="section-sub">真实界面预览，体验流畅的学习闭环</p>
             </div>
             <div class="showcase">
-                <!-- 屏幕1：答案解析 -->
+                <!-- 屏幕1：首页 / 搜索 -->
                 <div class="showcase-item reveal">
                     <div class="phone phone-sm">
                         <div class="phone-notch"></div>
-                        <div class="phone-screen">
-                            <div class="app-status"><span>9:41</span><span class="app-status-r"><span class="bat">100</span></span></div>
-                            <div class="app-head"><div class="app-title-sm">答案解析</div></div>
-                            <div class="ans-card">
-                                <div class="ans-q">已知 lim(x→0) sin x / x = ?</div>
-                                <div class="ans-a"><span class="ans-tag">答案</span> <b>1</b></div>
-                                <div class="ans-step">
-                                    <div class="ans-step-h">解析步骤</div>
-                                    <div class="ans-step-l">① 这是重要极限之一</div>
-                                    <div class="ans-step-l">② lim(x→0) sin x / x = 1</div>
-                                    <div class="ans-step-l">③ 可用洛必达或夹逼准则证明</div>
+                        <div class="phone-screen screen-slot">
+                            <div class="screen-mock">
+                                <div class="app-status"><span>9:41</span><span class="app-status-r"><span class="bat">100</span></span></div>
+                                <div class="app-head"><div class="app-title-sm">大学答案</div>
+                                    <div class="app-search"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>搜题号 / 关键词</span></div>
                                 </div>
-                                <div class="ans-kp"><span class="kp-tag">知识点</span> 重要极限 · 洛必达法则</div>
+                                <div class="app-camera"><div class="app-camera-inner"><span class="cam-corner tl"></span><span class="cam-corner tr"></span><span class="cam-corner bl"></span><span class="cam-corner br"></span><span class="cam-text">对准题目拍照即搜</span></div></div>
+                                <div class="app-quick">
+                                    <div class="quick-item"><span class="qi-icon" style="background:#EEF1FF;color:#5B5FEF">高</span>高等数学</div>
+                                    <div class="quick-item"><span class="qi-icon" style="background:#E8FBF3;color:#15B97D">英</span>大学英语</div>
+                                    <div class="quick-item"><span class="qi-icon" style="background:#FFF3E8;color:#F08C2E">物</span>大学物理</div>
+                                    <div class="quick-item"><span class="qi-icon" style="background:#FFEEF4;color:#E84A8A">化</span>无机化学</div>
+                                </div>
                             </div>
-                            <div class="ans-actions">
-                                <span class="aa aa-fav">★ 收藏</span>
-                                <span class="aa aa-wrong">✎ 加入错题</span>
-                                <span class="aa aa-prac">↻ 同类题</span>
+                            <img class="screen-shot" src="assets/img/shot-1.jpg" alt="大学答案 首页搜索界面" onerror="this.classList.add('missing')">
+                        </div>
+                    </div>
+                    <h4>首页 · 拍照搜题</h4>
+                    <p>一拍即搜，全学科快捷入口</p>
+                </div>
+
+                <!-- 屏幕2：答案解析 -->
+                <div class="showcase-item reveal" style="--delay:.08s">
+                    <div class="phone phone-sm phone-center">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen screen-slot">
+                            <div class="screen-mock">
+                                <div class="app-status"><span>9:41</span><span class="app-status-r"><span class="bat">100</span></span></div>
+                                <div class="app-head"><div class="app-title-sm">答案解析</div></div>
+                                <div class="ans-card">
+                                    <div class="ans-q">已知 lim(x→0) sin x / x = ?</div>
+                                    <div class="ans-a"><span class="ans-tag">答案</span> <b>1</b></div>
+                                    <div class="ans-step">
+                                        <div class="ans-step-h">解析步骤</div>
+                                        <div class="ans-step-l">① 这是重要极限之一</div>
+                                        <div class="ans-step-l">② lim(x→0) sin x / x = 1</div>
+                                        <div class="ans-step-l">③ 可用洛必达或夹逼准则证明</div>
+                                    </div>
+                                    <div class="ans-kp"><span class="kp-tag">知识点</span> 重要极限 · 洛必达法则</div>
+                                </div>
+                                <div class="ans-actions">
+                                    <span class="aa aa-fav">★ 收藏</span>
+                                    <span class="aa aa-wrong">✎ 加入错题</span>
+                                    <span class="aa aa-prac">↻ 同类题</span>
+                                </div>
                             </div>
+                            <img class="screen-shot" src="assets/img/shot-2.jpg" alt="大学答案 答案解析界面" onerror="this.classList.add('missing')">
                         </div>
                     </div>
                     <h4>答案解析</h4>
                     <p>步骤清晰，知识点可点击跳转</p>
                 </div>
 
-                <!-- 屏幕2：错题本 -->
-                <div class="showcase-item reveal" style="--delay:.12s">
-                    <div class="phone phone-sm phone-center">
+                <!-- 屏幕3：错题本 -->
+                <div class="showcase-item reveal" style="--delay:.16s">
+                    <div class="phone phone-sm">
                         <div class="phone-notch"></div>
-                        <div class="phone-screen">
-                            <div class="app-status"><span>9:41</span><span class="app-status-r"><span class="bat">100</span></span></div>
-                            <div class="app-head"><div class="app-title-sm">我的错题本</div></div>
-                            <div class="wrong-tabs"><span class="wt-active">全部</span><span>高数</span><span>英语</span><span>物理</span></div>
-                            <div class="wrong-list">
-                                <div class="wrong-row"><span class="wr-diff d3">难</span><div><b>求积分 ∫(2x+1)dx</b><small>高等数学 · 2 小时前</small></div><span class="wr-st">待复习</span></div>
-                                <div class="wrong-row"><span class="wr-diff d2">中</span><div><b>定语从句辨析</b><small>大学英语 · 昨天</small></div><span class="wr-st done">已掌握</span></div>
-                                <div class="wrong-row"><span class="wr-diff d3">难</span><div><b>洛伦兹力方向判断</b><small>大学物理 · 3 天前</small></div><span class="wr-st">待复习</span></div>
-                                <div class="wrong-row"><span class="wr-diff d1">易</span><div><b>氧化还原配平</b><small>无机化学 · 上周</small></div><span class="wr-st done">已掌握</span></div>
+                        <div class="phone-screen screen-slot">
+                            <div class="screen-mock">
+                                <div class="app-status"><span>9:41</span><span class="app-status-r"><span class="bat">100</span></span></div>
+                                <div class="app-head"><div class="app-title-sm">我的错题本</div></div>
+                                <div class="wrong-tabs"><span class="wt-active">全部</span><span>高数</span><span>英语</span><span>物理</span></div>
+                                <div class="wrong-list">
+                                    <div class="wrong-row"><span class="wr-diff d3">难</span><div><b>求积分 ∫(2x+1)dx</b><small>高等数学 · 2 小时前</small></div><span class="wr-st">待复习</span></div>
+                                    <div class="wrong-row"><span class="wr-diff d2">中</span><div><b>定语从句辨析</b><small>大学英语 · 昨天</small></div><span class="wr-st done">已掌握</span></div>
+                                    <div class="wrong-row"><span class="wr-diff d3">难</span><div><b>洛伦兹力方向判断</b><small>大学物理 · 3 天前</small></div><span class="wr-st">待复习</span></div>
+                                    <div class="wrong-row"><span class="wr-diff d1">易</span><div><b>氧化还原配平</b><small>无机化学 · 上周</small></div><span class="wr-st done">已掌握</span></div>
+                                </div>
                             </div>
+                            <img class="screen-shot" src="assets/img/shot-3.jpg" alt="大学答案 错题本界面" onerror="this.classList.add('missing')">
                         </div>
                     </div>
                     <h4>错题本</h4>
                     <p>智能归类，复习提醒不遗漏</p>
                 </div>
 
-                <!-- 屏幕3：真题 -->
+                <!-- 屏幕4：历年真题 -->
                 <div class="showcase-item reveal" style="--delay:.24s">
-                    <div class="phone phone-sm">
+                    <div class="phone phone-sm phone-center">
                         <div class="phone-notch"></div>
-                        <div class="phone-screen">
-                            <div class="app-status"><span>9:41</span><span class="app-status-r"><span class="bat">100</span></span></div>
-                            <div class="app-head"><div class="app-title-sm">历年真题</div></div>
-                            <div class="paper-filter">
-                                <span class="pf-active">高等数学</span>
-                                <span>2024</span><span>2023</span><span>2022</span>
+                        <div class="phone-screen screen-slot">
+                            <div class="screen-mock">
+                                <div class="app-status"><span>9:41</span><span class="app-status-r"><span class="bat">100</span></span></div>
+                                <div class="app-head"><div class="app-title-sm">历年真题</div></div>
+                                <div class="paper-filter">
+                                    <span class="pf-active">高等数学</span>
+                                    <span>2024</span><span>2023</span><span>2022</span>
+                                </div>
+                                <div class="paper-card">
+                                    <div class="paper-h"><b>2024 期末 A 卷</b><span class="paper-dl">PDF</span></div>
+                                    <small>某重点大学 · 共 12 题 · 满分 100</small>
+                                    <div class="paper-meta"><span>含答案</span><span>含解析</span><span>评分要点</span></div>
+                                </div>
+                                <div class="paper-card">
+                                    <div class="paper-h"><b>2023 期末 B 卷</b><span class="paper-dl">PDF</span></div>
+                                    <small>某重点大学 · 共 10 题 · 满分 100</small>
+                                    <div class="paper-meta"><span>含答案</span><span>含解析</span></div>
+                                </div>
+                                <div class="paper-card">
+                                    <div class="paper-h"><b>考研真题汇编</b><span class="paper-dl">PDF</span></div>
+                                    <small>2015-2024 · 数一数二数三</small>
+                                    <div class="paper-meta"><span>含答案</span><span>视频讲解</span></div>
+                                </div>
                             </div>
-                            <div class="paper-card">
-                                <div class="paper-h"><b>2024 期末 A 卷</b><span class="paper-dl">PDF</span></div>
-                                <small>某重点大学 · 共 12 题 · 满分 100</small>
-                                <div class="paper-meta"><span>含答案</span><span>含解析</span><span>评分要点</span></div>
-                            </div>
-                            <div class="paper-card">
-                                <div class="paper-h"><b>2023 期末 B 卷</b><span class="paper-dl">PDF</span></div>
-                                <small>某重点大学 · 共 10 题 · 满分 100</small>
-                                <div class="paper-meta"><span>含答案</span><span>含解析</span></div>
-                            </div>
-                            <div class="paper-card">
-                                <div class="paper-h"><b>考研真题汇编</b><span class="paper-dl">PDF</span></div>
-                                <small>2015-2024 · 数一数二数三</small>
-                                <div class="paper-meta"><span>含答案</span><span>视频讲解</span></div>
-                            </div>
+                            <img class="screen-shot" src="assets/img/shot-4.jpg" alt="大学答案 历年真题界面" onerror="this.classList.add('missing')">
                         </div>
                     </div>
                     <h4>历年真题</h4>
                     <p>按院校年份分类，附评分要点</p>
+                </div>
+
+                <!-- 屏幕5：我的 / 学习中心 -->
+                <div class="showcase-item reveal" style="--delay:.32s">
+                    <div class="phone phone-sm">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen screen-slot">
+                            <div class="screen-mock">
+                                <div class="app-status"><span>9:41</span><span class="app-status-r"><span class="bat">100</span></span></div>
+                                <div class="me-head"><div class="me-avatar"></div><div><b>同学</b><small>已学习 128 小时</small></div></div>
+                                <div class="me-stats"><span><b>23</b><small>收藏</small></span><span><b>15</b><small>错题</small></span><span><b>6</b><small>真题</small></span></div>
+                                <div class="me-menu">
+                                    <div class="me-row"><span class="me-ic" style="background:#EEF1FF;color:#5B5FEF">★</span>我的收藏<i>›</i></div>
+                                    <div class="me-row"><span class="me-ic" style="background:#FFF3E8;color:#F08C2E">⚐</span>复习计划<i>›</i></div>
+                                    <div class="me-row"><span class="me-ic" style="background:#E8FBF3;color:#15B97D">◔</span>学习报告<i>›</i></div>
+                                    <div class="me-row"><span class="me-ic" style="background:#F3EEFF;color:#7B4FE3">⚙</span>设置<i>›</i></div>
+                                </div>
+                            </div>
+                            <img class="screen-shot" src="assets/img/shot-5.jpg" alt="大学答案 我的中心界面" onerror="this.classList.add('missing')">
+                        </div>
+                    </div>
+                    <h4>我的 · 学习中心</h4>
+                    <p>学习数据一目了然，复习有计划</p>
                 </div>
             </div>
         </div>
@@ -382,9 +450,9 @@
                 </div>
             </div>
             <div class="download-qr">
-                <div class="qr">
-                    <div class="qr-grid" id="qrGrid"></div>
-                    <div class="qr-logo">答</div>
+                <div class="qr-slot">
+                    <div class="qr qr-fallback"><div class="qr-grid" id="qrGrid"></div><div class="qr-logo">答</div></div>
+                    <img class="wxacode" src="assets/img/wxacode.png" alt="大学答案 微信小程序码" onerror="this.classList.add('missing')">
                 </div>
                 <p class="qr-tip">微信扫一扫 · 即开即用</p>
             </div>

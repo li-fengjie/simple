@@ -102,9 +102,9 @@
         });
     }
 
-    /* ---------- 生成伪二维码图案 ---------- */
-    var qrGrid = document.getElementById('qrGrid');
-    if (qrGrid) {
+    /* ---------- 生成伪二维码图案（所有 .qr-grid 兜底用，真实小程序码图片会覆盖） ---------- */
+    var qrGrids = document.querySelectorAll('.qr-grid');
+    if (qrGrids.length) {
         var N = 21; // 21x21 经典二维码尺寸
         function rand(x, y) {
             var s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453;
@@ -123,25 +123,28 @@
             }
             return null; // 不在任何定位图案内
         }
-        var frag = document.createDocumentFragment();
-        var c = (N - 1) / 2;
-        for (var y = 0; y < N; y++) {
-            for (var x = 0; x < N; x++) {
-                var finder = inFinder(x, y);
-                var on;
-                if (finder !== null) {
-                    on = finder;
-                } else if (Math.abs(x - c) <= 2 && Math.abs(y - c) <= 2) {
-                    on = false; // 中心 logo 区域留空
-                } else {
-                    on = rand(x, y) > 0.55; // 伪随机数据点
+        function buildPattern() {
+            var frag = document.createDocumentFragment();
+            var c = (N - 1) / 2;
+            for (var y = 0; y < N; y++) {
+                for (var x = 0; x < N; x++) {
+                    var finder = inFinder(x, y);
+                    var on;
+                    if (finder !== null) {
+                        on = finder;
+                    } else if (Math.abs(x - c) <= 2 && Math.abs(y - c) <= 2) {
+                        on = false; // 中心 logo 区域留空
+                    } else {
+                        on = rand(x, y) > 0.55; // 伪随机数据点
+                    }
+                    var cell = document.createElement('i');
+                    if (!on) cell.style.background = 'transparent';
+                    frag.appendChild(cell);
                 }
-                var cell = document.createElement('i');
-                if (!on) cell.style.background = 'transparent';
-                frag.appendChild(cell);
             }
+            return frag;
         }
-        qrGrid.appendChild(frag);
+        qrGrids.forEach(function (grid) { grid.appendChild(buildPattern()); });
     }
 
     /* ---------- 返回顶部 ---------- */

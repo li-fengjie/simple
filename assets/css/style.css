@@ -147,19 +147,19 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .hero-trust p { font-size: 14px; color: var(--ink-3); }
 .hero-trust strong { color: var(--ink); }
 
-/* ---------- 手机模型 ---------- */
+/* ---------- 手机模型（屏幕比例 9:16，匹配真实截图，避免留白/变形） ---------- */
 .hero-phone { position: relative; display: flex; justify-content: center; }
 .phone {
-    position: relative; width: 290px; height: 590px;
-    background: #0F172A; border-radius: 46px; padding: 12px;
+    position: relative; width: 300px; height: 515px;
+    background: #0F172A; border-radius: 42px; padding: 12px;
     box-shadow: var(--shadow-lg), inset 0 0 0 2px rgba(255,255,255,.06);
 }
 .phone-notch {
-    position: absolute; top: 18px; left: 50%; transform: translateX(-50%);
-    width: 120px; height: 26px; background: #0F172A; border-radius: 0 0 18px 18px; z-index: 3;
+    position: absolute; top: 16px; left: 50%; transform: translateX(-50%);
+    width: 110px; height: 24px; background: #0F172A; border-radius: 0 0 16px 16px; z-index: 3;
 }
 .phone-screen {
-    width: 100%; height: 100%; background: #fff; border-radius: 36px; overflow: hidden;
+    width: 100%; height: 100%; background: #fff; border-radius: 32px; overflow: hidden;
     display: flex; flex-direction: column; padding: 0; position: relative;
 }
 .phone-glow {
@@ -459,14 +459,14 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .showcase-item { text-align: center; flex: 0 0 264px; max-width: 264px; }
 .showcase-item h4 { margin-top: 22px; font-size: 17px; font-weight: 800; }
 .showcase-item p { color: var(--ink-3); font-size: 13.5px; margin-top: 4px; }
-.phone-sm { width: 264px; height: 488px; border-radius: 38px; padding: 10px; margin: 0 auto; }
-.phone-sm .phone-notch { width: 96px; height: 22px; top: 14px; }
-.phone-sm .phone-screen { border-radius: 30px; padding: 0; overflow: hidden; }
-.phone-center { transform: translateY(-26px); }
+.phone-sm { width: 264px; height: 454px; border-radius: 34px; padding: 10px; margin: 0 auto; }
+.phone-sm .phone-notch { width: 88px; height: 20px; top: 12px; }
+.phone-sm .phone-screen { border-radius: 26px; padding: 0; overflow: hidden; }
+.phone-center { transform: translateY(-22px); }
 
 /* 小程序码展示卡片 */
 .showcase-qr { flex: 0 0 220px; max-width: 220px; align-self: center; }
-.qr-showcase { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 488px; }
+.qr-showcase { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 454px; }
 .qr-slot-big {
     position: relative; width: 200px; height: 200px;
     background: #fff; border-radius: 24px;
@@ -665,10 +665,10 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     .footer-inner { grid-template-columns: 1fr; gap: 36px; }
     .showcase { gap: 28px 16px; }
     .showcase-item { flex: 0 0 220px; max-width: 220px; }
-    .phone-sm { width: 220px; height: 407px; }
-    .phone-center { transform: translateY(-18px); }
+    .phone-sm { width: 220px; height: 376px; }
+    .phone-center { transform: translateY(-16px); }
     .showcase-qr { flex: 0 0 200px; }
-    .qr-showcase { height: 407px; }
+    .qr-showcase { height: 376px; }
     .qr-slot-big { width: 170px; height: 170px; }
     .hero-qr-card { left: -10px; bottom: 24px; padding: 10px 14px 10px 10px; }
     .hero-qr-card .qr-slot { width: 64px; height: 64px; }
@@ -699,7 +699,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     .hero-title { font-size: clamp(30px, 8vw, 40px); }
     .hero-actions { justify-content: center; width: 100%; }
     .hero-actions .btn { flex: 1; min-width: 0; }
-    .hero-phone .phone { width: 260px; height: 530px; }
+    .hero-phone .phone { width: 260px; height: 444px; }
 
     .stats { padding: 40px 0; }
     .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
@@ -736,10 +736,10 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 
     .showcase { gap: 40px 16px; }
     .showcase-item { flex: 0 0 240px; max-width: 240px; }
-    .phone-sm { width: 240px; height: 444px; }
+    .phone-sm { width: 240px; height: 411px; }
     .phone-center { transform: none; }
     .showcase-qr { flex: 0 0 220px; max-width: 220px; }
-    .qr-showcase { height: 444px; }
+    .qr-showcase { height: 411px; }
     .qr-slot-big { width: 180px; height: 180px; }
     .hero-qr-card { position: static; justify-content: center; margin: 20px auto 0; }
     .hero-qr-card .qr-slot { width: 72px; height: 72px; }

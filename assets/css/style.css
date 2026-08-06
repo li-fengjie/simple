@@ -248,21 +248,23 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .subject-more .sub-emoji { background: var(--bg-alt); color: var(--ink-3); }
 
 /* ---------- 应用展示 ---------- */
-.showcase { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 24px; align-items: flex-end; }
-.showcase-item { text-align: center; flex: 0 0 240px; max-width: 240px; }
+.showcase { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px 24px; align-items: flex-end; }
+.showcase-item { text-align: center; flex: 0 0 264px; max-width: 264px; }
 .showcase-item h4 { margin-top: 22px; font-size: 18px; font-weight: 800; }
 .showcase-item p { color: var(--ink-3); font-size: 14px; margin-top: 4px; }
-.phone-sm { width: 240px; height: 490px; border-radius: 38px; padding: 10px; margin: 0 auto; }
+/* 手机框比例对齐 9:16 截图，宽 264 → 内容高约 469，无裁切无变形 */
+.phone-sm { width: 264px; height: 488px; border-radius: 38px; padding: 10px; margin: 0 auto; }
 .phone-sm .phone-notch { width: 96px; height: 22px; top: 14px; }
-.phone-sm .phone-screen { border-radius: 30px; padding: 32px 13px 12px; }
+.phone-sm .phone-screen { border-radius: 30px; padding: 0; overflow: hidden; }
 .phone-center { transform: translateY(-26px); }
 
-/* 截图插槽：放真实截图后自动覆盖模拟界面，未放时模拟界面兜底 */
-.screen-slot { position: relative; }
-.screen-mock { position: relative; z-index: 1; height: 100%; display: flex; flex-direction: column; }
+/* 截图插槽：比例对齐后 cover 填充，无裁切无变形 */
+.screen-slot { position: relative; background: #fff; width: 100%; height: 100%; }
+.screen-mock { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; padding: 32px 13px 12px; }
 .screen-shot {
     position: absolute; inset: 0; width: 100%; height: 100%;
-    object-fit: cover; z-index: 2; background: #fff;
+    object-fit: cover; object-position: center;
+    z-index: 2; background: #fff;
 }
 .screen-shot.missing { display: none; }
 
@@ -435,9 +437,9 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     .download-list { grid-template-columns: 1fr 1fr; max-width: 420px; }
     .download-btns { justify-content: center; }
     .footer-inner { grid-template-columns: 1fr; gap: 36px; }
-    .showcase { gap: 24px 16px; }
-    .showcase-item { flex: 0 0 200px; max-width: 200px; }
-    .phone-sm { width: 200px; height: 410px; }
+    .showcase { gap: 28px 16px; }
+    .showcase-item { flex: 0 0 220px; max-width: 220px; }
+    .phone-sm { width: 220px; height: 407px; }
     .phone-center { transform: translateY(-18px); }
     .hero-qr-card { left: -10px; bottom: 24px; padding: 10px 14px 10px 10px; }
     .hero-qr-card .qr-slot { width: 64px; height: 64px; }
@@ -483,8 +485,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     .sub-emoji { width: 40px; height: 40px; font-size: 18px; }
 
     .showcase { gap: 40px 16px; }
-    .showcase-item { flex: 0 0 250px; max-width: 250px; }
-    .phone-sm { width: 250px; height: 500px; }
+    .showcase-item { flex: 0 0 260px; max-width: 260px; }
+    .phone-sm { width: 260px; height: 480px; }
     .phone-center { transform: none; }
     /* 移动端小程序码卡片改为静态居中，避免溢出 */
     .hero-qr-card { position: static; justify-content: center; margin: 20px auto 0; }

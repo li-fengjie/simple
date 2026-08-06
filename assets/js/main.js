@@ -1,5 +1,5 @@
 /* ============================================
-   大学答案 · 介绍首页交互
+   我要大学答案 · 介绍首页交互
    ============================================ */
 (function () {
     'use strict';
@@ -9,9 +9,9 @@
     var navLinks = document.getElementById('navLinks');
 
     function closeMenu() {
-        navToggle.classList.remove('active');
-        navLinks.classList.remove('open');
-        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle && navToggle.classList.remove('active');
+        navLinks && navLinks.classList.remove('open');
+        navToggle && navToggle.setAttribute('aria-expanded', 'false');
     }
 
     if (navToggle && navLinks) {
@@ -20,11 +20,9 @@
             navToggle.classList.toggle('active', open);
             navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
-        // 点击链接后关闭菜单
         navLinks.querySelectorAll('a').forEach(function (a) {
             a.addEventListener('click', closeMenu);
         });
-        // 点击外部关闭
         document.addEventListener('click', function (e) {
             if (!navLinks.contains(e.target) && !navToggle.contains(e.target)) {
                 closeMenu();
@@ -102,26 +100,25 @@
         });
     }
 
-    /* ---------- 生成伪二维码图案（所有 .qr-grid 兜底用，真实小程序码图片会覆盖） ---------- */
+    /* ---------- 生成伪二维码图案（兜底用，真实小程序码图片会覆盖） ---------- */
     var qrGrids = document.querySelectorAll('.qr-grid');
     if (qrGrids.length) {
-        var N = 21; // 21x21 经典二维码尺寸
+        var N = 21;
         function rand(x, y) {
             var s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453;
             return s - Math.floor(s);
         }
-        // 三个角的定位图案（7x7）：外框实心、中圈空白、中心 3x3 实心
         function inFinder(x, y) {
             var blocks = [[0, 0], [N - 7, 0], [0, N - 7]];
             for (var b = 0; b < blocks.length; b++) {
                 var dx = x - blocks[b][0], dy = y - blocks[b][1];
                 if (dx >= 0 && dx <= 6 && dy >= 0 && dy <= 6) {
-                    if (dx === 0 || dx === 6 || dy === 0 || dy === 6) return true;   // 外框
-                    if (dx === 1 || dx === 5 || dy === 1 || dy === 5) return false; // 空白环
-                    return true;                                                    // 中心 3x3
+                    if (dx === 0 || dx === 6 || dy === 0 || dy === 6) return true;
+                    if (dx === 1 || dx === 5 || dy === 1 || dy === 5) return false;
+                    return true;
                 }
             }
-            return null; // 不在任何定位图案内
+            return null;
         }
         function buildPattern() {
             var frag = document.createDocumentFragment();
@@ -133,9 +130,9 @@
                     if (finder !== null) {
                         on = finder;
                     } else if (Math.abs(x - c) <= 2 && Math.abs(y - c) <= 2) {
-                        on = false; // 中心 logo 区域留空
+                        on = false;
                     } else {
-                        on = rand(x, y) > 0.55; // 伪随机数据点
+                        on = rand(x, y) > 0.55;
                     }
                     var cell = document.createElement('i');
                     if (!on) cell.style.background = 'transparent';
@@ -145,6 +142,40 @@
             return frag;
         }
         qrGrids.forEach(function (grid) { grid.appendChild(buildPattern()); });
+    }
+
+    /* ---------- 教材分类 Tab 切换 ---------- */
+    var bookTabs = document.querySelectorAll('.book-tabs .bt');
+    var bookCards = document.querySelectorAll('.books-grid .book-card');
+    if (bookTabs.length && bookCards.length) {
+        bookTabs.forEach(function (tab) {
+            tab.addEventListener('click', function () {
+                var cat = tab.getAttribute('data-tab');
+                bookTabs.forEach(function (t) { t.classList.remove('active'); });
+                tab.classList.add('active');
+                bookCards.forEach(function (card) {
+                    if (card.classList.contains('book-more')) return;
+                    var cats = (card.getAttribute('data-cat') || '').split(' ');
+                    if (cat === 'hot' || cats.indexOf(cat) !== -1) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    }
+
+    /* ---------- 高校地区 Tab 切换 ---------- */
+    var uniTabs = document.querySelectorAll('.uni-tabs .ut');
+    if (uniTabs.length) {
+        uniTabs.forEach(function (tab) {
+            if (tab.classList.contains('more')) return;
+            tab.addEventListener('click', function () {
+                uniTabs.forEach(function (t) { t.classList.remove('active'); });
+                tab.classList.add('active');
+            });
+        });
     }
 
     /* ---------- 返回顶部 ---------- */
@@ -175,7 +206,7 @@
         var id = l.getAttribute('href');
         if (id && id.charAt(0) === '#') linkMap[id.slice(1)] = l;
     });
-    if ('IntersectionObserver' in window && sections.length) {
+    if ('IntersectionObserver' in window && sections.length && Object.keys(linkMap).length) {
         var navIO = new IntersectionObserver(function (entries) {
             entries.forEach(function (entry) {
                 if (entry.isIntersecting) {

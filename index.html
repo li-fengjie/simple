@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <meta name="description" content="大学答案小程序 — 大学生的随身答案助手。拍照搜题、智能题库、答案解析、错题本、历年真题，覆盖高数、英语、物理、化学、计算机等全学科。">
-    <meta name="keywords" content="大学答案,题库,拍照搜题,答案解析,错题本,历年真题,大学学习">
-    <meta name="theme-color" content="#5B5FEF">
-    <meta property="og:title" content="大学答案 · 大学生的随身答案助手">
-    <meta property="og:description" content="拍照搜题、智能题库、答案解析、错题本、历年真题，覆盖全学科。">
+    <meta name="description" content="我要大学答案小程序 - 大学生的随身学习助手。课后答案、期末备考、考研资料、扫码搜书、网课刷题、CET四六级、普通话、计算机等级考试、热门高校全覆盖。">
+    <meta name="keywords" content="大学答案,课后答案,高等数学,新视野大学英语,考研资料,CET4,CET6,普通话考试,计算机二级,大学网课">
+    <meta name="theme-color" content="#22C55E">
+    <meta property="og:title" content="我要大学答案 · 大学生的随身学习助手">
+    <meta property="og:description" content="课后答案、期末备考、考研资料、扫码搜书、网课刷题，覆盖全学科。">
     <meta property="og:type" content="website">
-    <title>大学答案 · 大学生的随身答案助手</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%235B5FEF'/><text x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>答</text></svg>">
+    <title>我要大学答案 · 大学生的随身学习助手</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2322C55E'/><text x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>答</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -19,16 +19,17 @@
     <!-- ===== 导航栏 ===== -->
     <header class="nav" id="nav">
         <div class="container nav-inner">
-            <a href="#home" class="logo" aria-label="大学答案">
+            <a href="#home" class="logo" aria-label="我要大学答案">
                 <span class="logo-mark">答</span>
-                <span class="logo-text">大学答案</span>
+                <span class="logo-text">我要大学答案</span>
             </a>
             <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link">首页</a>
                 <a href="#features" class="nav-link">核心功能</a>
-                <a href="#subjects" class="nav-link">学科覆盖</a>
+                <a href="#books" class="nav-link">教材分类</a>
+                <a href="#exams" class="nav-link">考试中心</a>
+                <a href="#universities" class="nav-link">热门高校</a>
                 <a href="#showcase" class="nav-link">应用展示</a>
-                <a href="#steps" class="nav-link">使用流程</a>
-                <a href="#faq" class="nav-link">常见问题</a>
                 <a href="#download" class="btn btn-primary nav-cta">立即体验</a>
             </nav>
             <button class="nav-toggle" id="navToggle" aria-label="菜单" aria-expanded="false">
@@ -37,7 +38,7 @@
         </div>
     </header>
 
-    <!-- ===== Hero ===== -->
+    <!-- ===== Hero：首页地图 + 数据 ===== -->
     <section class="hero" id="home">
         <div class="hero-bg">
             <span class="blob blob-1"></span>
@@ -46,10 +47,11 @@
         </div>
         <div class="container hero-inner">
             <div class="hero-content reveal">
-                <span class="badge"><i class="dot"></i> 微信小程序 · 已服务百万大学生</span>
-                <h1 class="hero-title">一拍即得，<br><span class="grad-text">大学答案</span>随身查</h1>
+                <span class="badge"><i class="dot"></i> 微信小程序 · 大学生都在用的学习助手</span>
+                <h1 class="hero-title">我要大学答案<br><span class="grad-text">大学生的随身答案</span></h1>
                 <p class="hero-desc">
-                    拍照搜题、智能题库、详尽解析、错题本与历年真题一站式集合，覆盖高等数学、大学英语、物理、化学、计算机等全学科。让复习更高效，让答案更清晰。
+                    课后答案、期末备考、考研资料、扫码搜书、网课刷题一站式集合，
+                    覆盖高等数学、大学英语等主流教材，CET 四六级、普通话、计算机等级考试真题题库。
                 </p>
                 <div class="hero-actions">
                     <a href="#download" class="btn btn-primary btn-lg">
@@ -60,60 +62,93 @@
                 </div>
                 <div class="hero-trust">
                     <div class="avatars">
-                        <span style="background:linear-gradient(135deg,#667eea,#764ba2)"></span>
-                        <span style="background:linear-gradient(135deg,#f093fb,#f5576c)"></span>
-                        <span style="background:linear-gradient(135deg,#4facfe,#00f2fe)"></span>
-                        <span style="background:linear-gradient(135deg,#43e97b,#38f9d7)"></span>
+                        <span style="background:linear-gradient(135deg,#22C55E,#16A34A)"></span>
+                        <span style="background:linear-gradient(135deg,#3B82F6,#1D4ED8)"></span>
+                        <span style="background:linear-gradient(135deg,#F59E0B,#D97706)"></span>
+                        <span style="background:linear-gradient(135deg,#EF4444,#DC2626)"></span>
                     </div>
-                    <p><strong>1,200,000+</strong> 同学正在使用 · 覆盖 <strong>2,000+</strong> 高校</p>
+                    <p>已服务 <strong>500万+</strong> 大学生 · 覆盖 <strong>2851</strong> 所高校</p>
                 </div>
             </div>
 
-            <!-- 手机模型：搜索页 -->
+            <!-- 手机模型 + 小程序码 -->
             <div class="hero-phone reveal" aria-hidden="true">
                 <div class="phone">
                     <div class="phone-notch"></div>
                     <div class="phone-screen">
                         <div class="app-status">
-                            <span>9:41</span>
+                            <span>12:13</span>
                             <span class="app-status-r">
-                                <svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor"><path d="M1 7h2v3H1zm4-2h2v5H5zm4-2h2v7H9zm4-2h2v9h-2z"/></svg>
-                                <svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor"><path d="M7 2c2 0 4 .8 5.5 2L11 5.5C10 4.5 8.5 4 7 4S4 4.5 3 5.5L1.5 4C3 2.8 5 2 7 2z"/></svg>
                                 <span class="bat">100</span>
                             </span>
                         </div>
                         <div class="app-head">
-                            <div class="app-title">大学答案</div>
+                            <div class="app-title">我要大学答案</div>
                             <div class="app-search">
                                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
-                                <span>搜题号 / 关键词 / 科目</span>
+                                <span>请输入书名或题目或前言词</span>
                             </div>
                         </div>
-                        <div class="app-camera">
-                            <div class="app-camera-inner">
-                                <span class="cam-corner tl"></span>
-                                <span class="cam-corner tr"></span>
-                                <span class="cam-corner bl"></span>
-                                <span class="cam-corner br"></span>
-                                <span class="cam-text">对准题目拍照即搜</span>
+                        <!-- 中国地图区域 -->
+                        <div class="app-map">
+                            <div class="china-map">
+                                <svg viewBox="0 0 400 320" class="map-svg" aria-hidden="true">
+                                    <!-- 简化的中国地图轮廓 -->
+                                    <path class="map-land" d="
+                                        M90,80 L110,60 L140,50 L180,45 L220,50 L260,55 L290,70 L320,85 L345,110
+                                        L355,140 L360,170 L355,200 L340,230 L320,250 L295,265 L260,275 L220,278
+                                        L180,275 L145,265 L115,250 L90,230 L70,205 L55,175 L50,145 L55,115 L70,90 Z
+                                    "/>
+                                    <!-- 主要高校分布点 -->
+                                    <circle class="map-dot" cx="130" cy="110" r="5"/><!-- 北京 -->
+                                    <circle class="map-dot" cx="135" cy="125" r="4"/><!-- 天津 -->
+                                    <circle class="map-dot" cx="160" cy="150" r="4.5"/><!-- 上海 -->
+                                    <circle class="map-dot" cx="150" cy="145" r="4"/><!-- 江苏 -->
+                                    <circle class="map-dot" cx="175" cy="175" r="4"/><!-- 浙江 -->
+                                    <circle class="map-dot" cx="115" cy="160" r="4"/><!-- 湖北 -->
+                                    <circle class="map-dot" cx="195" cy="200" r="4.5"/><!-- 广东 -->
+                                    <circle class="map-dot" cx="145" cy="115" r="3.5"/><!-- 河北 -->
+                                    <circle class="map-dot" cx="100" cy="130" r="3.5"/><!-- 陕西 -->
+                                    <circle class="map-dot" cx="130" cy="175" r="3.5"/><!-- 湖南 -->
+                                    <circle class="map-dot" cx="165" cy="115" r="3.5"/><!-- 山东 -->
+                                    <circle class="map-dot" cx="120" cy="200" r="3.5"/><!-- 广西 -->
+                                    <circle class="map-dot" cx="85" cy="145" r="3.5"/><!-- 四川 -->
+                                    <circle class="map-dot" cx="155" cy="95" r="3"/><!-- 辽宁 -->
+                                    <circle class="map-dot" cx="175" cy="90" r="3"/><!-- 吉林 -->
+                                    <circle class="map-dot" cx="190" cy="80" r="3"/><!-- 黑龙江 -->
+                                    <circle class="map-dot" cx="205" cy="155" r="3"/><!-- 福建 -->
+                                    <circle class="map-dot" cx="150" cy="175" r="3"/><!-- 江西 -->
+                                    <circle class="map-dot" cx="105" cy="110" r="3"/><!-- 山西 -->
+                                    <circle class="map-dot" cx="115" cy="145" r="3"/><!-- 河南 -->
+                                </svg>
                             </div>
-                        </div>
-                        <div class="app-quick">
-                            <div class="quick-item"><span class="qi-icon" style="background:#EEF1FF;color:#5B5FEF">高</span>高等数学</div>
-                            <div class="quick-item"><span class="qi-icon" style="background:#E8FBF3;color:#15B97D">英</span>大学英语</div>
-                            <div class="quick-item"><span class="qi-icon" style="background:#FFF3E8;color:#F08C2E">物</span>大学物理</div>
-                            <div class="quick-item"><span class="qi-icon" style="background:#FFEEF4;color:#E84A8A">化</span>无机化学</div>
-                            <div class="quick-item"><span class="qi-icon" style="background:#EAF2FF;color:#2B7FE0">机</span>计算机网络</div>
-                            <div class="quick-item"><span class="qi-icon" style="background:#F3EEFF;color:#7B4FE3">经</span>微观经济学</div>
+                            <!-- 数据标签 -->
+                            <div class="map-stats">
+                                <div class="ms-item" style="--ms:#22C55E">
+                                    <div class="ms-num">3000+</div>
+                                    <div class="ms-label">教材</div>
+                                </div>
+                                <div class="ms-item" style="--ms:#3B82F6">
+                                    <div class="ms-num">5000+</div>
+                                    <div class="ms-label">高校</div>
+                                </div>
+                                <div class="ms-item" style="--ms:#F59E0B">
+                                    <div class="ms-num">500万+</div>
+                                    <div class="ms-label">大学生在用</div>
+                                </div>
+                            </div>
+                            <div class="map-cta">
+                                我要大学答案-大学生都在用的小程序 ›
+                            </div>
                         </div>
                     </div>
                 </div>
                 <div class="phone-glow"></div>
-                <!-- 小程序码卡片（显著位置）：放真实小程序码后自动显示，否则显示伪二维码兜底 -->
+                <!-- 小程序码卡片 -->
                 <div class="hero-qr-card">
                     <div class="qr-slot">
                         <div class="qr qr-fallback"><div class="qr-grid"></div><div class="qr-logo">答</div></div>
-                        <img class="wxacode" src="assets/img/wxacode.png" alt="大学答案 微信小程序码" onerror="this.classList.add('missing')">
+                        <img class="wxacode" src="assets/img/wxacode.png" alt="我要大学答案 微信小程序码" onerror="this.classList.add('missing')">
                     </div>
                     <div class="hero-qr-text">
                         <strong>扫码即用</strong>
@@ -131,110 +166,480 @@
     <section class="stats">
         <div class="container stats-grid">
             <div class="stat reveal">
+                <div class="stat-num" data-count="3000" data-suffix="+">0</div>
+                <div class="stat-label">收录教材</div>
+            </div>
+            <div class="stat reveal">
                 <div class="stat-num" data-count="500" data-suffix="万+">0</div>
-                <div class="stat-label">题库题目</div>
+                <div class="stat-label">累计服务用户</div>
             </div>
             <div class="stat reveal">
-                <div class="stat-num" data-count="120" data-suffix="万+">0</div>
-                <div class="stat-label">累计用户</div>
+                <div class="stat-num" data-count="2851" data-suffix="">0</div>
+                <div class="stat-label">覆盖高校</div>
             </div>
             <div class="stat reveal">
-                <div class="stat-num" data-count="38" data-suffix="+">0</div>
-                <div class="stat-label">覆盖学科</div>
-            </div>
-            <div class="stat reveal">
-                <div class="stat-num" data-count="99.2" data-suffix="%" data-decimal="1">0</div>
-                <div class="stat-label">解析准确率</div>
+                <div class="stat-num" data-count="1000" data-suffix="万+">0</div>
+                <div class="stat-label">服务用户次数</div>
             </div>
         </div>
     </section>
 
-    <!-- ===== 核心功能 ===== -->
+    <!-- ===== 核心功能（8大入口） ===== -->
     <section class="section" id="features">
         <div class="container">
             <div class="section-head reveal">
                 <span class="section-tag">核心功能</span>
-                <h2 class="section-title">为大学生学习而生的<span class="grad-text">六大能力</span></h2>
-                <p class="section-sub">从搜题到掌握，每一个环节都经过精心打磨</p>
+                <h2 class="section-title">八大学习入口，<span class="grad-text">一站式直达</span></h2>
+                <p class="section-sub">从课后作业到期末备考，从教材答案到等级考试，全面覆盖大学学习场景</p>
             </div>
             <div class="features-grid">
                 <article class="feature-card reveal">
-                    <div class="feature-icon" style="--c1:#5B5FEF;--c2:#8B5CF6">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19V8a2 2 0 0 0-2-2h-3.2L16 4H8L6.2 6H3a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2z"/><circle cx="12" cy="13" r="4"/><path d="M12 11v4M10 13h4"/></svg>
+                    <div class="feature-icon" style="--c1:#22C55E;--c2:#16A34A">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 15h6M9 11h6"/></svg>
                     </div>
-                    <h3>拍照搜题</h3>
-                    <p>AI 图像识别 + OCR，对准题目一拍即搜，0.8 秒返回匹配答案，支持手写与印刷体。</p>
-                    <ul class="feature-tags"><li>智能裁切</li><li>多题同框</li><li>手写识别</li></ul>
+                    <h3>课后答案</h3>
+                    <p>覆盖高等数学、大学英语、大学物理等3000+主流教材，同步章节习题详细解析。</p>
+                    <ul class="feature-tags"><li>同济版高数</li><li>新视野英语</li><li>章节同步</li></ul>
                 </article>
 
                 <article class="feature-card reveal">
-                    <div class="feature-icon" style="--c1:#15B97D;--c2:#0EA5E9">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    <div class="feature-icon" style="--c1:#EF4444;--c2:#DC2626">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg>
                     </div>
-                    <h3>智能题库</h3>
-                    <p>500 万+ 题目覆盖主流教材与习题集，按章节、知识点、难度三级检索，精准定位。</p>
-                    <ul class="feature-tags"><li>教材同步</li><li>知识点检索</li><li>难度分级</li></ul>
+                    <h3>期末备考</h3>
+                    <p>历年期末真题汇编，核心知识点总结，考前突击冲刺提分神器。</p>
+                    <ul class="feature-tags"><li>真题试卷</li><li>考点速记</li><li>考前冲刺</li></ul>
                 </article>
 
                 <article class="feature-card reveal">
-                    <div class="feature-icon" style="--c1:#F08C2E;--c2:#EF4444">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                    <div class="feature-icon" style="--c1:#8B5CF6;--c2:#7C3AED">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
                     </div>
-                    <h3>详尽解析</h3>
-                    <p>不止给答案，更讲清思路。每题配有步骤拆解、知识点标注与易错提醒，知其然更知其所以然。</p>
-                    <ul class="feature-tags"><li>步骤拆解</li><li>知识点标注</li><li>易错提醒</li></ul>
+                    <h3>考研资料</h3>
+                    <p>考研数学、英语、政治全套复习资料，名校历年真题与参考答案解析。</p>
+                    <ul class="feature-tags"><li>考研数学</li><li>考研英语</li><li>政治红宝书</li></ul>
                 </article>
 
                 <article class="feature-card reveal">
-                    <div class="feature-icon" style="--c1:#E84A8A;--c2:#F093FB">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                    <div class="feature-icon" style="--c1:#F59E0B;--c2:#D97706">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V4h16v3M9 20h6M12 4v16"/><path d="M20 7v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7"/></svg>
                     </div>
-                    <h3>错题本</h3>
-                    <p>一键收藏错题，自动归类科目与知识点，支持定期复习推送与同类题强化练习，告别反复踩坑。</p>
-                    <ul class="feature-tags"><li>智能归类</li><li>复习提醒</li><li>同类题练</li></ul>
+                    <h3>扫码搜书</h3>
+                    <p>扫描教材条形码或ISBN号，快速定位教材答案，一键收藏随时查看。</p>
+                    <ul class="feature-tags"><li>条码扫描</li><li>ISBN检索</li><li>快速定位</li></ul>
                 </article>
 
                 <article class="feature-card reveal">
-                    <div class="feature-icon" style="--c1:#2B7FE0;--c2:#06B6D4">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+                    <div class="feature-icon" style="--c1:#06B6D4;--c2:#0891B2">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
                     </div>
-                    <h3>历年真题</h3>
-                    <p>收录近 10 年期末与考研真题，按院校/年份分类，附标准答案与阅卷式评分要点，备考更高效。</p>
-                    <ul class="feature-tags"><li>期末真题</li><li>考研真题</li><li>评分要点</li></ul>
+                    <h3>网课刷题</h3>
+                    <p>知到、学习通、智慧树等主流网课平台答案与题库，刷题效率翻倍。</p>
+                    <ul class="feature-tags"><li>知到/智慧树</li><li>学习通</li><li>章节测验</li></ul>
                 </article>
 
                 <article class="feature-card reveal">
-                    <div class="feature-icon" style="--c1:#7B4FE3;--c2:#A855F7">
+                    <div class="feature-icon" style="--c1:#3B82F6;--c2:#2563EB">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0z"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+                    </div>
+                    <h3>听力训练</h3>
+                    <p>大学英语四六级听力真题，支持原文对照、倍速播放，提升听力水平。</p>
+                    <ul class="feature-tags"><li>四级听力</li><li>六级听力</li><li>逐句精听</li></ul>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon" style="--c1:#EC4899;--c2:#DB2777">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
                     </div>
-                    <h3>学习社区</h3>
-                    <p>遇到难题？发起讨论求助同学与助教，优质解析可被采纳获积分，共建校园互助学习圈。</p>
-                    <ul class="feature-tags"><li>在线讨论</li><li>助教答疑</li><li>积分激励</li></ul>
+                    <h3>大学内容</h3>
+                    <p>学习攻略、社团经验、入党指南、竞赛信息、校园生活，大学生成长必备知识库。</p>
+                    <ul class="feature-tags"><li>学习攻略</li><li>竞赛信息</li><li>校园生活</li></ul>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="feature-icon" style="--c1:#14B8A6;--c2:#0D9488">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h3>更多内容</h3>
+                    <p>持续扩充中，涵盖转专业指南、留学准备、求职攻略等实用内容。</p>
+                    <ul class="feature-tags"><li>转专业</li><li>留学申请</li><li>求职攻略</li></ul>
                 </article>
             </div>
         </div>
     </section>
 
-    <!-- ===== 学科覆盖 ===== -->
-    <section class="section section-alt" id="subjects">
+    <!-- ===== 教材分类展示 ===== -->
+    <section class="section section-alt" id="books">
         <div class="container">
             <div class="section-head reveal">
-                <span class="section-tag">学科覆盖</span>
-                <h2 class="section-title">理工商文，<span class="grad-text">全学科一站直达</span></h2>
-                <p class="section-sub">38+ 学科持续扩充，匹配主流教材版本</p>
+                <span class="section-tag">教材分类</span>
+                <h2 class="section-title">热门教材，<span class="grad-text">答案随时查</span></h2>
+                <p class="section-sub">覆盖数学类、外语类、经管类、计算机类等主流学科教材</p>
             </div>
-            <div class="subjects-grid reveal">
-                <div class="subject" style="--sc:#5B5FEF"><span class="sub-emoji">∑</span><div><strong>高等数学</strong><small>微积分 · 线代 · 概率</small></div></div>
-                <div class="subject" style="--sc:#15B97D"><span class="sub-emoji">A</span><div><strong>大学英语</strong><small>四六级 · 翻译 · 写作</small></div></div>
-                <div class="subject" style="--sc:#F08C2E"><span class="sub-emoji">⚛</span><div><strong>大学物理</strong><small>力 · 热 · 电 · 光</small></div></div>
-                <div class="subject" style="--sc:#E84A8A"><span class="sub-emoji">⚗</span><div><strong>大学化学</strong><small>无机 · 有机 · 分析</small></div></div>
-                <div class="subject" style="--sc:#2B7FE0"><span class="sub-emoji">{ }</span><div><strong>计算机</strong><small>数据结构 · 网络 · 算法</small></div></div>
-                <div class="subject" style="--sc:#7B4FE3"><span class="sub-emoji">¥</span><div><strong>经管类</strong><small>经济学 · 管理学 · 会计</small></div></div>
-                <div class="subject" style="--sc:#0EA5E9"><span class="sub-emoji">⚙</span><div><strong>机械工程</strong><small>制图 · 力学 · 材料</small></div></div>
-                <div class="subject" style="--sc:#EF4444"><span class="sub-emoji">⚖</span><div><strong>法学</strong><small>民法 · 刑法 · 宪法</small></div></div>
-                <div class="subject" style="--sc:#14B8A6"><span class="sub-emoji">†</span><div><strong>医学</strong><small>解剖 · 生理 · 药理</small></div></div>
-                <div class="subject" style="--sc:#A855F7"><span class="sub-emoji">✎</span><div><strong>语言文学</strong><small>现代汉语 · 古代文学</small></div></div>
-                <div class="subject subject-more"><span class="sub-emoji">+</span><div><strong>更多学科</strong><small>持续上线中</small></div></div>
+
+            <!-- 分类 Tab -->
+            <div class="book-tabs reveal">
+                <button class="bt active" data-tab="hot">🔥 热门</button>
+                <button class="bt" data-tab="math">数学类</button>
+                <button class="bt" data-tab="english">外语类</button>
+                <button class="bt" data-tab="econ">经管类</button>
+                <button class="bt" data-tab="cs">计算机类</button>
+            </div>
+
+            <!-- 教材卡片列表 -->
+            <div class="books-grid reveal">
+                <div class="book-card" data-cat="hot math">
+                    <div class="book-cover" style="background:linear-gradient(135deg,#0EA5E9,#0284C7)">
+                        <div class="book-title-cn">高等数学</div>
+                        <div class="book-edition">（第七版）上册</div>
+                    </div>
+                    <div class="book-info">
+                        <h4>高等数学（第七版）（上册）</h4>
+                        <p class="book-meta">
+                            <span>作者：同济大学数学系编</span>
+                            <span>出版社：高等教育出版社</span>
+                        </p>
+                        <div class="book-foot">
+                            <span class="learners">👥 13050人已学</span>
+                            <span class="book-btn">查看答案 →</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card" data-cat="hot english">
+                    <div class="book-cover" style="background:linear-gradient(135deg,#22C55E,#15803D)">
+                        <div class="book-title-cn">新视野大学英语</div>
+                        <div class="book-edition">（第三版）读写</div>
+                    </div>
+                    <div class="book-info">
+                        <h4>新视野大学英语（第三版）读写教程</h4>
+                        <p class="book-meta">
+                            <span>作者：郑树棠</span>
+                            <span>出版社：外语教学与研究出版社</span>
+                        </p>
+                        <div class="book-foot">
+                            <span class="learners">👥 7808人已学</span>
+                            <span class="book-btn">查看答案 →</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card" data-cat="hot english">
+                    <div class="book-cover" style="background:linear-gradient(135deg,#F59E0B,#D97706)">
+                        <div class="book-title-cn">新视野大学英语</div>
+                        <div class="book-edition">（第三版）读写</div>
+                    </div>
+                    <div class="book-info">
+                        <h4>新视野大学英语（第三版）读写教程</h4>
+                        <p class="book-meta">
+                            <span>作者：郑树棠</span>
+                            <span>出版社：外语教学与研究出版社</span>
+                        </p>
+                        <div class="book-foot">
+                            <span class="learners">👥 8844人已学</span>
+                            <span class="book-btn">查看答案 →</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card" data-cat="hot english">
+                    <div class="book-cover" style="background:linear-gradient(135deg,#8B5CF6,#7C3AED)">
+                        <div class="book-title-cn">新视野大学英语</div>
+                        <div class="book-edition">（第三版）视听说</div>
+                    </div>
+                    <div class="book-info">
+                        <h4>新视野大学英语（第三版）视听说教程</h4>
+                        <p class="book-meta">
+                            <span>作者：郑树棠</span>
+                            <span>出版社：外语教学与研究出版社</span>
+                        </p>
+                        <div class="book-foot">
+                            <span class="learners">👥 10123人已学</span>
+                            <span class="book-btn">查看答案 →</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card" data-cat="math hot">
+                    <div class="book-cover" style="background:linear-gradient(135deg,#06B6D4,#0891B2)">
+                        <div class="book-title-cn">高等数学</div>
+                        <div class="book-edition">（第七版）下册</div>
+                    </div>
+                    <div class="book-info">
+                        <h4>高等数学（第七版）（下册）</h4>
+                        <p class="book-meta">
+                            <span>作者：同济大学数学系编</span>
+                            <span>出版社：高等教育出版社</span>
+                        </p>
+                        <div class="book-foot">
+                            <span class="learners">👥 11082人已学</span>
+                            <span class="book-btn">查看答案 →</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card book-more">
+                    <div class="book-more-inner">
+                        <div class="book-more-icon">+</div>
+                        <div>
+                            <strong>更多教材</strong>
+                            <small>3000+教材持续收录中</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 考试中心 ===== -->
+    <section class="section" id="exams">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">考试中心</span>
+                <h2 class="section-title">等级考试题库，<span class="grad-text">备考更高效</span></h2>
+                <p class="section-sub">CET 四六级、普通话、计算机等级考试全覆盖</p>
+            </div>
+
+            <!-- 英语 -->
+            <div class="exam-block reveal">
+                <div class="exam-block-head">
+                    <div class="ebh-icon" style="background:linear-gradient(135deg,#3B82F6,#2563EB)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    </div>
+                    <h3>全国英语等级考试</h3>
+                </div>
+                <div class="exam-grid">
+                    <div class="exam-card cet4">
+                        <div class="exam-badge">CET4</div>
+                        <h4>四级考试</h4>
+                        <p>近10年真题 · 听力原文 · 作文模板</p>
+                        <span class="exam-cta">开始刷题 →</span>
+                    </div>
+                    <div class="exam-card cet6">
+                        <div class="exam-badge">CET6</div>
+                        <h4>六级考试</h4>
+                        <p>历年真题 · 阅读精讲 · 翻译技巧</p>
+                        <span class="exam-cta">开始刷题 →</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 普通话 -->
+            <div class="exam-block reveal" style="--delay:.06s">
+                <div class="exam-block-head">
+                    <div class="ebh-icon" style="background:linear-gradient(135deg,#EF4444,#DC2626)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></svg>
+                    </div>
+                    <h3>普通话水平测试</h3>
+                </div>
+                <div class="exam-grid one-col">
+                    <div class="exam-card pth">
+                        <div class="exam-badge">PSC</div>
+                        <h4>普通话考试</h4>
+                        <p>单音节字词 · 多音节词语 · 朗读作品 · 命题说话 全套训练题库</p>
+                        <span class="exam-cta">开始练习 →</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 计算机 -->
+            <div class="exam-block reveal" style="--delay:.12s">
+                <div class="exam-block-head">
+                    <div class="ebh-icon" style="background:linear-gradient(135deg,#8B5CF6,#7C3AED)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                    </div>
+                    <h3>计算机等级考试</h3>
+                </div>
+                <div class="exam-grid four-col">
+                    <div class="exam-card mini nc2">
+                        <div class="exam-badge sm">二级</div>
+                        <h5>计算机二级</h5>
+                        <small>MS Office / C语言 / Python</small>
+                    </div>
+                    <div class="exam-card mini db">
+                        <div class="exam-badge sm">工程师</div>
+                        <h5>数据库工程师</h5>
+                        <small>四级数据库</small>
+                    </div>
+                    <div class="exam-card mini ise">
+                        <div class="exam-badge sm">工程师</div>
+                        <h5>信息安全工程师</h5>
+                        <small>软考中级</small>
+                    </div>
+                    <div class="exam-card mini sd">
+                        <div class="exam-badge sm">设计师</div>
+                        <h5>软件设计师</h5>
+                        <small>软考中级</small>
+                    </div>
+                    <div class="exam-card mini ise2">
+                        <div class="exam-badge sm">工程师</div>
+                        <h5>信息安全工程</h5>
+                        <small>计算机四级</small>
+                    </div>
+                    <div class="exam-card mini nc3">
+                        <div class="exam-badge sm">三级</div>
+                        <h5>计算机三级</h5>
+                        <small>网络技术 / 数据库</small>
+                    </div>
+                    <div class="exam-card mini sad">
+                        <div class="exam-badge sm">设计师</div>
+                        <h5>系统架构设计师</h5>
+                        <small>软考高级</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 热门高校 ===== -->
+    <section class="section section-alt" id="universities">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">热门高校</span>
+                <h2 class="section-title"><span class="grad-text">2851 所</span> 大学覆盖，有你的母校吗？</h2>
+                <p class="section-sub">按地区快速查找你的大学专属学习资料</p>
+            </div>
+
+            <!-- 地区 Tab -->
+            <div class="uni-tabs reveal">
+                <button class="ut active" data-region="beijing">北京</button>
+                <button class="ut" data-region="tianjin">天津</button>
+                <button class="ut" data-region="hebei">河北</button>
+                <button class="ut" data-region="shanxi">山西</button>
+                <button class="ut more">更多地区 →</button>
+            </div>
+
+            <div class="uni-count reveal">大学列表（共 2851 所大学）</div>
+
+            <!-- 高校 Logo 墙 -->
+            <div class="uni-grid reveal">
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#6B21A8,#581C87)">清</div>
+                    <strong>清华大学</strong>
+                    <small>北京 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#7E22CE,#6B21A8)">北</div>
+                    <strong>北京大学</strong>
+                    <small>北京 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#9333EA,#7E22CE)">师</div>
+                    <strong>北京师范大学</strong>
+                    <small>北京 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#059669,#047857)">华</div>
+                    <strong>华东师范大学</strong>
+                    <small>上海 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#0891B2,#0E7490)">师</div>
+                    <strong>华中师范大学</strong>
+                    <small>湖北 · 211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#DC2626,#B91C1C)">人</div>
+                    <strong>中国人民大学</strong>
+                    <small>北京 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#2563EB,#1D4ED8)">厦</div>
+                    <strong>厦门大学</strong>
+                    <small>福建 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#0284C7,#0369A1)">武</div>
+                    <strong>武汉大学</strong>
+                    <small>湖北 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#CA8A04,#A16207)">复</div>
+                    <strong>复旦大学</strong>
+                    <small>上海 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#475569,#334155)">同</div>
+                    <strong>同济大学</strong>
+                    <small>上海 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#B91C1C,#991B1B)">科</div>
+                    <strong>北京科技大学</strong>
+                    <small>北京 · 211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#0F766E,#115E59)">川</div>
+                    <strong>四川大学</strong>
+                    <small>四川 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#4338CA,#3730A3)">吉</div>
+                    <strong>吉林大学</strong>
+                    <small>吉林 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#0369A1,#075985)">兰</div>
+                    <strong>兰州大学</strong>
+                    <small>甘肃 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#7C2D12,#9A3412)">山</div>
+                    <strong>中山大学</strong>
+                    <small>广东 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#15803D,#166534)">科</div>
+                    <strong>华中科技大学</strong>
+                    <small>湖北 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#7C3AED,#6D28D9)">电</div>
+                    <strong>电子科技大学</strong>
+                    <small>四川 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#1E40AF,#1E3A8A)">河</div>
+                    <strong>河海大学</strong>
+                    <small>江苏 · 211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg:#E11D48,#BE123C)">电</div>
+                    <strong>华北电力大学</strong>
+                    <small>北京 · 211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#BE185D,#9D174D)">湖</div>
+                    <strong>湖南大学</strong>
+                    <small>湖南 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#991B1B,#7F1D1D)">重</div>
+                    <strong>重庆大学</strong>
+                    <small>重庆 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#0E7490,#155E75)">浙</div>
+                    <strong>浙江大学</strong>
+                    <small>浙江 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#BE123C,#9F1239)">交</div>
+                    <strong>上海交通大学</strong>
+                    <small>上海 · 985/211</small>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo" style="background:linear-gradient(135deg,#374151,#1F2937)">广</div>
+                    <strong>广东工业大学</strong>
+                    <small>广东 · 本科</small>
+                </div>
+                <div class="uni-card uni-more">
+                    <div class="uni-more-inner">
+                        <div class="uni-search-icon">🔍</div>
+                        <strong>搜索更多高校</strong>
+                        <small>微信小程序内查看全部</small>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -244,185 +649,146 @@
         <div class="container">
             <div class="section-head reveal">
                 <span class="section-tag">应用展示</span>
-                <h2 class="section-title">五大核心场景，<span class="grad-text">一目了然</span></h2>
-                <p class="section-sub">真实界面预览，体验流畅的学习闭环</p>
+                <h2 class="section-title">真实界面预览，<span class="grad-text">上手即会</span></h2>
+                <p class="section-sub">小程序核心界面展示，体验流畅的学习闭环</p>
             </div>
             <div class="showcase">
-                <!-- 屏幕1：首页 / 搜索 -->
+                <!-- 屏幕1：首页地图 -->
                 <div class="showcase-item reveal">
                     <div class="phone phone-sm">
                         <div class="phone-notch"></div>
                         <div class="phone-screen screen-slot">
                             <div class="screen-mock">
-                                <div class="app-status"><span>9:41</span><span class="app-status-r"><span class="bat">100</span></span></div>
-                                <div class="app-head"><div class="app-title-sm">大学答案</div>
-                                    <div class="app-search"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>搜题号 / 关键词</span></div>
+                                <div class="app-status"><span>12:13</span><span class="app-status-r"><span class="bat">100</span></span></div>
+                                <div class="app-head"><div class="app-title-sm">我要大学答案</div>
+                                    <div class="app-search"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>请输入书名或题目或前言词</span></div>
                                 </div>
-                                <div class="app-camera"><div class="app-camera-inner"><span class="cam-corner tl"></span><span class="cam-corner tr"></span><span class="cam-corner bl"></span><span class="cam-corner br"></span><span class="cam-text">对准题目拍照即搜</span></div></div>
-                                <div class="app-quick">
-                                    <div class="quick-item"><span class="qi-icon" style="background:#EEF1FF;color:#5B5FEF">高</span>高等数学</div>
-                                    <div class="quick-item"><span class="qi-icon" style="background:#E8FBF3;color:#15B97D">英</span>大学英语</div>
-                                    <div class="quick-item"><span class="qi-icon" style="background:#FFF3E8;color:#F08C2E">物</span>大学物理</div>
-                                    <div class="quick-item"><span class="qi-icon" style="background:#FFEEF4;color:#E84A8A">化</span>无机化学</div>
+                                <div class="app-map-small">
+                                    <div class="china-map-small"></div>
+                                    <div class="map-stats-small">
+                                        <div class="ms-s"><b>3000+</b><small>教材</small></div>
+                                        <div class="ms-s"><b>5000+</b><small>高校</small></div>
+                                        <div class="ms-s"><b>500万+</b><small>在用</small></div>
+                                    </div>
                                 </div>
                             </div>
-                            <img class="screen-shot" src="assets/img/shot-1.jpg" alt="大学答案 首页搜索界面" onerror="this.classList.add('missing')">
+                            <img class="screen-shot" src="assets/img/shot-1.jpg" alt="我要大学答案 首页" onerror="this.classList.add('missing')">
                         </div>
                     </div>
-                    <h4>首页 · 拍照搜题</h4>
-                    <p>一拍即搜，全学科快捷入口</p>
+                    <h4>首页 · 学习入口</h4>
+                    <p>八大功能入口，高校全国分布图</p>
                 </div>
 
-                <!-- 屏幕2：答案解析 -->
+                <!-- 屏幕2：教材列表 -->
                 <div class="showcase-item reveal" style="--delay:.08s">
                     <div class="phone phone-sm phone-center">
                         <div class="phone-notch"></div>
                         <div class="phone-screen screen-slot">
                             <div class="screen-mock">
-                                <div class="app-status"><span>9:41</span><span class="app-status-r"><span class="bat">100</span></span></div>
-                                <div class="app-head"><div class="app-title-sm">答案解析</div></div>
-                                <div class="ans-card">
-                                    <div class="ans-q">已知 lim(x→0) sin x / x = ?</div>
-                                    <div class="ans-a"><span class="ans-tag">答案</span> <b>1</b></div>
-                                    <div class="ans-step">
-                                        <div class="ans-step-h">解析步骤</div>
-                                        <div class="ans-step-l">① 这是重要极限之一</div>
-                                        <div class="ans-step-l">② lim(x→0) sin x / x = 1</div>
-                                        <div class="ans-step-l">③ 可用洛必达或夹逼准则证明</div>
-                                    </div>
-                                    <div class="ans-kp"><span class="kp-tag">知识点</span> 重要极限 · 洛必达法则</div>
-                                </div>
-                                <div class="ans-actions">
-                                    <span class="aa aa-fav">★ 收藏</span>
-                                    <span class="aa aa-wrong">✎ 加入错题</span>
-                                    <span class="aa aa-prac">↻ 同类题</span>
+                                <div class="app-status"><span>12:13</span><span class="app-status-r"><span class="bat">100</span></span></div>
+                                <div class="app-head"><div class="app-title-sm">教材答案</div></div>
+                                <div class="mini-book-tabs"><span class="active">🔥 热门</span><span>数学类</span><span>外语类</span></div>
+                                <div class="mini-book-list">
+                                    <div class="mbl-row"><div class="mbl-cover" style="background:#0EA5E9"></div><div><b>高等数学（第七版）上册</b><small>同济大学数学系编</small></div></div>
+                                    <div class="mbl-row"><div class="mbl-cover" style="background:#22C55E"></div><div><b>新视野大学英语</b><small>郑树棠 · 外研社</small></div></div>
                                 </div>
                             </div>
-                            <img class="screen-shot" src="assets/img/shot-2.jpg" alt="大学答案 答案解析界面" onerror="this.classList.add('missing')">
+                            <img class="screen-shot" src="assets/img/shot-2.jpg" alt="我要大学答案 教材分类" onerror="this.classList.add('missing')">
                         </div>
                     </div>
-                    <h4>答案解析</h4>
-                    <p>步骤清晰，知识点可点击跳转</p>
+                    <h4>教材分类 · 答案查询</h4>
+                    <p>分类Tab快速筛选，学习人数一目了然</p>
                 </div>
 
-                <!-- 屏幕3：错题本 -->
-                <div class="showcase-item reveal" style="--delay:.16s">
-                    <div class="phone phone-sm">
-                        <div class="phone-notch"></div>
-                        <div class="phone-screen screen-slot">
-                            <div class="screen-mock">
-                                <div class="app-status"><span>9:41</span><span class="app-status-r"><span class="bat">100</span></span></div>
-                                <div class="app-head"><div class="app-title-sm">我的错题本</div></div>
-                                <div class="wrong-tabs"><span class="wt-active">全部</span><span>高数</span><span>英语</span><span>物理</span></div>
-                                <div class="wrong-list">
-                                    <div class="wrong-row"><span class="wr-diff d3">难</span><div><b>求积分 ∫(2x+1)dx</b><small>高等数学 · 2 小时前</small></div><span class="wr-st">待复习</span></div>
-                                    <div class="wrong-row"><span class="wr-diff d2">中</span><div><b>定语从句辨析</b><small>大学英语 · 昨天</small></div><span class="wr-st done">已掌握</span></div>
-                                    <div class="wrong-row"><span class="wr-diff d3">难</span><div><b>洛伦兹力方向判断</b><small>大学物理 · 3 天前</small></div><span class="wr-st">待复习</span></div>
-                                    <div class="wrong-row"><span class="wr-diff d1">易</span><div><b>氧化还原配平</b><small>无机化学 · 上周</small></div><span class="wr-st done">已掌握</span></div>
-                                </div>
-                            </div>
-                            <img class="screen-shot" src="assets/img/shot-3.jpg" alt="大学答案 错题本界面" onerror="this.classList.add('missing')">
+                <!-- 屏幕3：小程序码（用二维码图替代shot-3的位置） -->
+                <div class="showcase-item showcase-qr reveal" style="--delay:.16s">
+                    <div class="qr-showcase">
+                        <div class="qr-slot-big">
+                            <div class="qr qr-fallback-big"><div class="qr-grid"></div><div class="qr-logo">答</div></div>
+                            <img class="wxacode" src="assets/img/wxacode.png" alt="我要大学答案 微信小程序码" onerror="this.classList.add('missing')">
                         </div>
+                        <h4>微信扫码即用</h4>
+                        <p>无需下载 · 即开即用 · 完全免费</p>
                     </div>
-                    <h4>错题本</h4>
-                    <p>智能归类，复习提醒不遗漏</p>
                 </div>
 
-                <!-- 屏幕4：历年真题 -->
+                <!-- 屏幕4：考试中心 -->
                 <div class="showcase-item reveal" style="--delay:.24s">
                     <div class="phone phone-sm phone-center">
                         <div class="phone-notch"></div>
                         <div class="phone-screen screen-slot">
                             <div class="screen-mock">
-                                <div class="app-status"><span>9:41</span><span class="app-status-r"><span class="bat">100</span></span></div>
-                                <div class="app-head"><div class="app-title-sm">历年真题</div></div>
-                                <div class="paper-filter">
-                                    <span class="pf-active">高等数学</span>
-                                    <span>2024</span><span>2023</span><span>2022</span>
+                                <div class="app-status"><span>12:13</span><span class="app-status-r"><span class="bat">100</span></span></div>
+                                <div class="app-head"><div class="app-title-sm">考试中心</div></div>
+                                <div class="mini-exam-section">
+                                    <div class="mes-title">全国英语等级考试</div>
+                                    <div class="mes-row"><div class="mes-b cet4">CET4</div><div class="mes-b cet6">CET6</div></div>
                                 </div>
-                                <div class="paper-card">
-                                    <div class="paper-h"><b>2024 期末 A 卷</b><span class="paper-dl">PDF</span></div>
-                                    <small>某重点大学 · 共 12 题 · 满分 100</small>
-                                    <div class="paper-meta"><span>含答案</span><span>含解析</span><span>评分要点</span></div>
-                                </div>
-                                <div class="paper-card">
-                                    <div class="paper-h"><b>2023 期末 B 卷</b><span class="paper-dl">PDF</span></div>
-                                    <small>某重点大学 · 共 10 题 · 满分 100</small>
-                                    <div class="paper-meta"><span>含答案</span><span>含解析</span></div>
-                                </div>
-                                <div class="paper-card">
-                                    <div class="paper-h"><b>考研真题汇编</b><span class="paper-dl">PDF</span></div>
-                                    <small>2015-2024 · 数一数二数三</small>
-                                    <div class="paper-meta"><span>含答案</span><span>视频讲解</span></div>
+                                <div class="mini-exam-section">
+                                    <div class="mes-title">普通话水平测试</div>
+                                    <div class="mes-row"><div class="mes-b pth">PSC</div></div>
                                 </div>
                             </div>
-                            <img class="screen-shot" src="assets/img/shot-4.jpg" alt="大学答案 历年真题界面" onerror="this.classList.add('missing')">
+                            <img class="screen-shot" src="assets/img/shot-4.jpg" alt="我要大学答案 考试中心" onerror="this.classList.add('missing')">
                         </div>
                     </div>
-                    <h4>历年真题</h4>
-                    <p>按院校年份分类，附评分要点</p>
+                    <h4>考试中心 · 备考刷题</h4>
+                    <p>CET、普通话、计算机等级全覆盖</p>
                 </div>
 
-                <!-- 屏幕5：我的 / 学习中心 -->
+                <!-- 屏幕5：热门高校 -->
                 <div class="showcase-item reveal" style="--delay:.32s">
                     <div class="phone phone-sm">
                         <div class="phone-notch"></div>
                         <div class="phone-screen screen-slot">
                             <div class="screen-mock">
-                                <div class="app-status"><span>9:41</span><span class="app-status-r"><span class="bat">100</span></span></div>
-                                <div class="me-head"><div class="me-avatar"></div><div><b>同学</b><small>已学习 128 小时</small></div></div>
-                                <div class="me-stats"><span><b>23</b><small>收藏</small></span><span><b>15</b><small>错题</small></span><span><b>6</b><small>真题</small></span></div>
-                                <div class="me-menu">
-                                    <div class="me-row"><span class="me-ic" style="background:#EEF1FF;color:#5B5FEF">★</span>我的收藏<i>›</i></div>
-                                    <div class="me-row"><span class="me-ic" style="background:#FFF3E8;color:#F08C2E">⚐</span>复习计划<i>›</i></div>
-                                    <div class="me-row"><span class="me-ic" style="background:#E8FBF3;color:#15B97D">◔</span>学习报告<i>›</i></div>
-                                    <div class="me-row"><span class="me-ic" style="background:#F3EEFF;color:#7B4FE3">⚙</span>设置<i>›</i></div>
+                                <div class="app-status"><span>12:13</span><span class="app-status-r"><span class="bat">100</span></span></div>
+                                <div class="app-head"><div class="app-title-sm">热门高校</div></div>
+                                <div class="mini-uni-tabs"><span class="active">北京</span><span>天津</span><span>河北</span></div>
+                                <div class="mini-uni-grid">
+                                    <div class="mu-item"><div class="mu-logo">清</div><small>清华大学</small></div>
+                                    <div class="mu-item"><div class="mu-logo">北</div><small>北京大学</small></div>
+                                    <div class="mu-item"><div class="mu-logo">师</div><small>北师大</small></div>
+                                    <div class="mu-item"><div class="mu-logo">人</div><small>人大</small></div>
                                 </div>
                             </div>
-                            <img class="screen-shot" src="assets/img/shot-5.jpg" alt="大学答案 我的中心界面" onerror="this.classList.add('missing')">
+                            <img class="screen-shot" src="assets/img/shot-5.jpg" alt="我要大学答案 热门高校" onerror="this.classList.add('missing')">
                         </div>
                     </div>
-                    <h4>我的 · 学习中心</h4>
-                    <p>学习数据一目了然，复习有计划</p>
+                    <h4>热门高校 · 查找资料</h4>
+                    <p>按地区筛选，2851所高校全覆盖</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ===== 使用流程 ===== -->
-    <section class="section section-alt" id="steps">
+    <!-- ===== 关于我们 ===== -->
+    <section class="about-section">
         <div class="container">
-            <div class="section-head reveal">
-                <span class="section-tag">使用流程</span>
-                <h2 class="section-title">三步上手，<span class="grad-text">简单高效</span></h2>
-                <p class="section-sub">无需注册即可体验，扫码即用</p>
-            </div>
-            <div class="steps">
-                <div class="step reveal">
-                    <div class="step-num">01</div>
-                    <div class="step-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h7v7h-7z" stroke-dasharray="2 2"/></svg>
+            <div class="about-card reveal">
+                <div class="about-book">
+                    <div class="about-book-cover">
+                        <div class="book-badge">大学生活</div>
+                        <svg viewBox="0 0 60 60" fill="none" class="book-icon">
+                            <circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="3"/>
+                            <path d="M18 24h24M18 32h24M18 40h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M24 18h12a3 3 0 0 1 3 3v24a3 3 0 0 1-3 3H24V18z" fill="currentColor" opacity=".2"/>
+                        </svg>
                     </div>
-                    <h3>微信扫码进入</h3>
-                    <p>打开微信扫一扫，无需下载安装，即开即用。</p>
                 </div>
-                <div class="step-line reveal"></div>
-                <div class="step reveal" style="--delay:.1s">
-                    <div class="step-num">02</div>
-                    <div class="step-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19V8a2 2 0 0 0-2-2h-3.2L16 4H8L6.2 6H3a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2z"/><circle cx="12" cy="13" r="4"/></svg>
-                    </div>
-                    <h3>拍照或搜索</h3>
-                    <p>对准题目拍照，或输入关键词、题号检索题库。</p>
-                </div>
-                <div class="step-line reveal" style="--delay:.1s"></div>
-                <div class="step reveal" style="--delay:.2s">
-                    <div class="step-num">03</div>
-                    <div class="step-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
-                    </div>
-                    <h3>查看解析巩固</h3>
-                    <p>查看步骤解析，收藏错题，定期复习直至掌握。</p>
+                <div class="about-content">
+                    <span class="section-tag">关于我们</span>
+                    <h2><span class="grad-text">我要大学答案</span> 是一个面向大学生的学习助手小程序</h2>
+                    <p class="about-desc">
+                        累计服务 500万+ 大学生，收录 3000+ 教材及课后答案，
+                        覆盖 5000+ 所高校，服务用户 1000万+ 次。
+                    </p>
+                    <ul class="about-list">
+                        <li><span class="al-check">✓</span> 3000+ 主流教材课后答案同步更新</li>
+                        <li><span class="al-check">✓</span> CET 四六级、普通话、计算机等级考试题库</li>
+                        <li><span class="al-check">✓</span> 2851 所高校专属学习资料快速查找</li>
+                        <li><span class="al-check">✓</span> 完全免费使用，无广告打扰</li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -433,12 +799,12 @@
         <div class="container download-inner reveal">
             <div class="download-content">
                 <span class="section-tag light">立即体验</span>
-                <h2>微信扫一扫，<br>开启高效复习之旅</h2>
-                <p>无需下载 App，打开微信扫一扫下方小程序码即可使用。复习不卡顿，答案随身查。</p>
+                <h2>微信扫一扫，<br>开启高效学习之旅</h2>
+                <p>无需下载 App，打开微信扫一扫下方小程序码即可使用。课后答案随时查，备考刷题更高效。</p>
                 <ul class="download-list">
                     <li><span class="ck">✓</span> 免下载，微信内直接打开</li>
-                    <li><span class="ck">✓</span> 题库实时更新，紧跟教材</li>
-                    <li><span class="ck">✓</span> 学习数据云端同步</li>
+                    <li><span class="ck">✓</span> 3000+ 教材实时更新</li>
+                    <li><span class="ck">✓</span> CET/普通话/计算机 考试题库</li>
                     <li><span class="ck">✓</span> 完全免费，无广告打扰</li>
                 </ul>
                 <div class="download-btns">
@@ -446,52 +812,15 @@
                         <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M8.7 13.4a3 3 0 0 1 .1 4.2 3 3 0 0 1-4.2-.1 3 3 0 0 1-.1-4.2 3 3 0 0 1 4.2.1Zm5.2-5.5a6.9 6.9 0 0 0 1.2 4 .6.6 0 0 1-.1.9.6.6 0 0 1-.8 0 5.7 5.7 0 0 1-1-3.3 5.7 5.7 0 0 1 1-3.2.6.6 0 0 1 .9-.1.6.6 0 0 1-.1.8Zm2.7-2.7a9.2 9.2 0 0 1 1.5 5.3 9.2 9.2 0 0 1-1.5 5.3.6.6 0 0 1-.8 0 .6.6 0 0 1-.1-.8 8 8 0 0 0 1.3-4.5 8 8 0 0 0-1.3-4.4.6.6 0 0 1 .1-.9.6.6 0 0 1 .8.1Z"/></svg>
                         微信扫码使用
                     </a>
-                    <a href="#faq" class="btn btn-outline-light btn-lg">使用帮助</a>
+                    <a href="#showcase" class="btn btn-outline-light btn-lg">查看界面</a>
                 </div>
             </div>
             <div class="download-qr">
                 <div class="qr-slot">
-                    <div class="qr qr-fallback"><div class="qr-grid" id="qrGrid"></div><div class="qr-logo">答</div></div>
-                    <img class="wxacode" src="assets/img/wxacode.png" alt="大学答案 微信小程序码" onerror="this.classList.add('missing')">
+                    <div class="qr qr-fallback"><div class="qr-grid"></div><div class="qr-logo">答</div></div>
+                    <img class="wxacode" src="assets/img/wxacode.png" alt="我要大学答案 微信小程序码" onerror="this.classList.add('missing')">
                 </div>
                 <p class="qr-tip">微信扫一扫 · 即开即用</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== FAQ ===== -->
-    <section class="section" id="faq">
-        <div class="container container-narrow">
-            <div class="section-head reveal">
-                <span class="section-tag">常见问题</span>
-                <h2 class="section-title">你可能想问的</h2>
-                <p class="section-sub">还有疑问？在小程序内点击「我的-反馈」联系客服</p>
-            </div>
-            <div class="faq-list reveal">
-                <details class="faq-item" open>
-                    <summary>大学答案小程序是免费的吗？<span class="faq-icon"></span></summary>
-                    <div class="faq-a">核心搜题、答案解析、错题本等功能完全免费，且无广告打扰。部分增值服务（如专家一对一答疑、专题视频课）可选订阅，不影响日常学习使用。</div>
-                </details>
-                <details class="faq-item">
-                    <summary>题目库覆盖哪些教材和版本？<span class="faq-icon"></span></summary>
-                    <div class="faq-a">已收录同济版高数、同济版线代、浙大版概率、同济版大学物理、人教版大学英语等主流教材的全部课后习题，并持续收录各高校自编习题集与历年真题。如未覆盖你的教材，可在「反馈」中提交，我们会优先排期录入。</div>
-                </details>
-                <details class="faq-item">
-                    <summary>拍照搜题的准确率怎么样？<span class="faq-icon"></span></summary>
-                    <div class="faq-a">印刷体题目识别准确率 99.2%，手写体题目识别准确率 95%+。建议拍摄时保持光线充足、画面清晰、避免反光；一次可框选多道题目，系统会自动拆分并逐一匹配。</div>
-                </details>
-                <details class="faq-item">
-                    <summary>在考试中使用是否合规？<span class="faq-icon"></span></summary>
-                    <div class="faq-a">本小程序定位为<strong>课后复习与自学辅助工具</strong>，严禁在任何正式考试、测验等考核场景中使用。请在合规前提下使用，诚信应考。</div>
-                </details>
-                <details class="faq-item">
-                    <summary>学习记录会同步吗？换设备会丢失吗？<span class="faq-icon"></span></summary>
-                    <div class="faq-a">授权微信登录后，收藏、错题本、学习记录均会云端同步。更换设备只需重新微信登录同一账号即可恢复全部数据。</div>
-                </details>
-                <details class="faq-item">
-                    <summary>如何反馈题目错误或建议？<span class="faq-icon"></span></summary>
-                    <div class="faq-a">在答案页点击「报错」可直接反馈题目问题；也可在「我的-意见反馈」中提交建议。我们会在 3 个工作日内处理并回复，被采纳的反馈可获得积分奖励。</div>
-                </details>
             </div>
         </div>
     </section>
@@ -502,38 +831,38 @@
             <div class="footer-brand">
                 <a href="#home" class="logo">
                     <span class="logo-mark">答</span>
-                    <span class="logo-text">大学答案</span>
+                    <span class="logo-text">我要大学答案</span>
                 </a>
-                <p>大学生的随身答案助手，让每一道题都不再难。</p>
+                <p>大学生的随身学习助手，课后答案、期末备考、考研资料一站直达。</p>
             </div>
             <div class="footer-cols">
                 <div class="footer-col">
-                    <h5>产品</h5>
-                    <a href="#features">核心功能</a>
-                    <a href="#subjects">学科覆盖</a>
-                    <a href="#showcase">应用展示</a>
-                    <a href="#download">立即体验</a>
+                    <h5>学习功能</h5>
+                    <a href="#features">课后答案</a>
+                    <a href="#features">期末备考</a>
+                    <a href="#features">考研资料</a>
+                    <a href="#features">扫码搜书</a>
+                </div>
+                <div class="footer-col">
+                    <h5>考试中心</h5>
+                    <a href="#exams">CET 四六级</a>
+                    <a href="#exams">普通话考试</a>
+                    <a href="#exams">计算机等级</a>
+                    <a href="#exams">软考真题</a>
                 </div>
                 <div class="footer-col">
                     <h5>帮助</h5>
-                    <a href="#steps">使用流程</a>
-                    <a href="#faq">常见问题</a>
+                    <a href="#universities">高校列表</a>
+                    <a href="#books">教材目录</a>
                     <a href="#">意见反馈</a>
-                    <a href="#">联系客服</a>
-                </div>
-                <div class="footer-col">
-                    <h5>关注我们</h5>
-                    <a href="#">微信公众号</a>
-                    <a href="#">小红书</a>
-                    <a href="#">B 站</a>
-                    <a href="#">QQ 群</a>
+                    <a href="#download">联系我们</a>
                 </div>
             </div>
         </div>
         <div class="footer-bottom">
             <div class="container">
-                <p>© <span id="year"></span> 大学答案 · 本站仅供学习交流使用，请诚信应考，严禁用于考试作弊</p>
-                <p class="footer-icp">本项目首页由 AI 辅助生成 · <a href="https://github.com/li-fengjie/simple" target="_blank" rel="noopener">GitHub</a></p>
+                <p>© <span id="year"></span> 我要大学答案 · 本站仅供学习交流使用，请诚信应考，严禁用于考试作弊</p>
+                <p class="footer-icp">累计服务 500万+ 大学生 · 覆盖 2851 所高校 · <a href="https://github.com/li-fengjie/simple" target="_blank" rel="noopener">GitHub</a></p>
             </div>
         </div>
     </footer>
